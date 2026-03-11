@@ -1,0 +1,42 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables — contains secrets like API keys, NEVER commit
+.env
+.env.local
+.env.*.local
+
+# But DO track the example template
+!.env.example
+
+# FAISS vector store — generated/large binary files, rebuild locally
+faiss_store/
+
+# Data files — PDFs and large files, add manually if needed
+data/pdf/
+data/vector_store/
+
+# Chroma / SQLite vector stores
+*.sqlite3
+notebook/vector_store/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python version file (optional, keep if team uses pyenv)
+.python-version
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
